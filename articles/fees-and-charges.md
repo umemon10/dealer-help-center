@@ -1,18 +1,14 @@
 ---
 title: Fees and charges
 audience: customers
-last_reviewed: 2025-04-22
+last_reviewed: 2026-12-02
 ---
 
 # Fees and charges
 
-## Late cancellation fee
+## Cancellation and missed appointments
 
-Appointments canceled less than 24 hours before the start time are charged a **$25** late-cancellation fee.
-
-## No-show fee
-
-If you miss your appointment without canceling, you're charged a **$40** no-show fee.
+There are no late-cancellation or no-show fees. Diagnostic and repair fees are unchanged. For cancellation options, see [Cancel or change a service appointment](cancel-or-change-an-appointment.md).
 
 ## Diagnostic fees
 
