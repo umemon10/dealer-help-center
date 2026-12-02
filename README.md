@@ -31,7 +31,7 @@ Requires Node.js 20 or later. There are no dependencies to install.
 npm test
 ```
 
-The check validates front matter and relative links.
+The check validates front matter, relative links and key cancellation, fee, status and history policy statements.
 
 ## Related repositories
 
